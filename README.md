@@ -1,6 +1,7 @@
 # Assignments for Software Development
 
-**Course:** Practice: Software Development, Salzburg University, Z_GIS
+**Course:** Practice: Software Development, Salzburg University, Z_GIS  
+
 **Author:** Lukas Fuchs
 
 ## Assignments
